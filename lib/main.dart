@@ -1,22 +1,19 @@
 import 'package:flutter/material.dart';
-import 'package:real_estate_ui/pages/sign_up/sign_up_page.dart';
+import 'package:real_estate_ui/pages/onboarding/onboarding_page.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const RealEstateApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class RealEstateApp extends StatelessWidget {
+  const RealEstateApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: SignUpPage(),
+      title: 'Real Estate App',
+      home: OnboardingPage(),
     );
   }
 }
