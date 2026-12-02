@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:real_estate_ui/pages/sign_in/sign_in_page.dart';
 
 class OnboardingPage extends StatelessWidget {
   const OnboardingPage({super.key});
@@ -106,7 +107,7 @@ class OnboardingPage extends StatelessWidget {
                         ),
                       ),
                       onPressed: () {
-                        // Navigation to Login Page
+                        Navigator.pushReplacement(context, MaterialPageRoute(builder: (context) => const SignInPage()));
                       },
                       child: const Row(
                         mainAxisAlignment: MainAxisAlignment.center,
