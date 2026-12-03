@@ -15,7 +15,7 @@ class OnboardingPage extends StatelessWidget {
         height: double.infinity,
         decoration: const BoxDecoration(
           image: DecorationImage(
-            image: AssetImage('assets/images/villa.jpg'),
+            image: AssetImage('assets/images/onboarding.jpg'),
             fit: BoxFit.cover,
             alignment: Alignment(0, -0.3),
           ),
@@ -40,11 +40,7 @@ class OnboardingPage extends StatelessWidget {
                 children: [
                   const SizedBox(height: 40),
 
-                  const Icon(
-                    Icons.home_work_outlined,
-                    size: 70,
-                    color: gold,
-                  ),
+                  const Icon(Icons.home_work_outlined, size: 70, color: gold),
 
                   const SizedBox(height: 12),
 
@@ -59,10 +55,7 @@ class OnboardingPage extends StatelessWidget {
 
                   const Text(
                     'Find Your Dream Home',
-                    style: TextStyle(
-                      color: Colors.white70,
-                      fontSize: 15,
-                    ),
+                    style: TextStyle(color: Colors.white70, fontSize: 15),
                   ),
 
                   const Spacer(),
@@ -86,10 +79,7 @@ class OnboardingPage extends StatelessWidget {
                     alignment: Alignment.centerLeft,
                     child: Text(
                       'Buy • Rent • Explore',
-                      style: TextStyle(
-                        color: Colors.white70,
-                        fontSize: 16,
-                      ),
+                      style: TextStyle(color: Colors.white70, fontSize: 16),
                     ),
                   ),
 
@@ -107,7 +97,12 @@ class OnboardingPage extends StatelessWidget {
                         ),
                       ),
                       onPressed: () {
-                        Navigator.pushReplacement(context, MaterialPageRoute(builder: (context) => const SignInPage()));
+                        Navigator.pushReplacement(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const SignInPage(),
+                          ),
+                        );
                       },
                       child: const Row(
                         mainAxisAlignment: MainAxisAlignment.center,
