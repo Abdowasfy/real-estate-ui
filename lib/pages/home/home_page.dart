@@ -47,7 +47,7 @@ class _HomePageState extends State<HomePage> {
                   crossAxisCount: 2,
                   crossAxisSpacing: 12,
                   mainAxisSpacing: 15,
-                  childAspectRatio: 0.72,
+                  childAspectRatio: 0.67,
                 ),
                 itemBuilder: (context, index) {
                   final property = properties[index];
