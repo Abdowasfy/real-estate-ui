@@ -15,7 +15,7 @@ class OnboardingPage extends StatelessWidget {
         height: double.infinity,
         decoration: const BoxDecoration(
           image: DecorationImage(
-            image: AssetImage('assets/images/onboarding.jpg'),
+            image: AssetImage('assets/images/apartment.png'),
             fit: BoxFit.cover,
             alignment: Alignment(0, -0.3),
           ),

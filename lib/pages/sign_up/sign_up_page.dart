@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:real_estate_ui/pages/sign_in/sign_in_page.dart';
 
 class SignUpPage extends StatefulWidget {
   const SignUpPage({super.key});
@@ -235,7 +236,11 @@ class _SignUpPageState extends State<SignUpPage> {
                       style: TextStyle(fontSize: 15, color: Color(0xFF101F3B)),
                     ),
                     TextButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.push(context, MaterialPageRoute(
+                          builder: (context) => const SignInPage(),
+                        ));
+                      },
                       child: const Text(
                         "Login",
                         style: TextStyle(

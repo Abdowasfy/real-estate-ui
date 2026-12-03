@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:real_estate_ui/pages/main_screen/main_screen.dart';
+import 'package:real_estate_ui/pages/onboarding/onboarding_page.dart';
 
 void main() {
   runApp(const RealEstateApp());
@@ -13,7 +13,7 @@ class RealEstateApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Real Estate App',
-      home: const MainScreen(),
+      home: const OnboardingPage(),
     );
   }
 }

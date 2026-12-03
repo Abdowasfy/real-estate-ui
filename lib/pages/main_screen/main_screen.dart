@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:google_nav_bar/google_nav_bar.dart';
+import 'package:real_estate_ui/pages/Favorite/favorite_page.dart';
 import 'package:real_estate_ui/pages/home/home_page.dart';
+import 'package:real_estate_ui/pages/profile/profile.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
@@ -14,8 +16,8 @@ class _MainScreenState extends State<MainScreen> {
 
   final List<Widget> screens = const [
     HomePage(),
-    Center(child: Text('Favorites')),
-    Center(child: Text('Profile')),
+    FavoritePage(),
+    Profile(),
   ];
 
   @override

@@ -17,12 +17,12 @@ class AppbarInfo extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             Text(
-              'القدوه',
+              'Mahmoud 3zab',
               style: TextStyle(fontSize: 19.0, color: Colors.grey),
             ),
             CircleAvatar(
               radius: 30.0,
-              backgroundImage: AssetImage('assets/images/mohamed.jpeg'),
+              backgroundImage: AssetImage('assets/images/azab.jpeg'),
             ),
           ],
         ),
