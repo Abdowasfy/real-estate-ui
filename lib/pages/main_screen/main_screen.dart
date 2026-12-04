@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_nav_bar/google_nav_bar.dart';
-import 'package:real_estate_ui/pages/Favorite/favorite_page.dart';
+import 'package:real_estate_ui/pages/explore/explore_page.dart';
 import 'package:real_estate_ui/pages/home/home_page.dart';
 import 'package:real_estate_ui/pages/profile/profile.dart';
 
@@ -16,7 +16,7 @@ class _MainScreenState extends State<MainScreen> {
 
   final List<Widget> screens = const [
     HomePage(),
-    FavoritePage(),
+    ExplorePage(),
     Profile(),
   ];
 
@@ -43,7 +43,7 @@ class _MainScreenState extends State<MainScreen> {
             },
             tabs: const [
               GButton(icon: Icons.home_outlined, text: 'Home'),
-              GButton(icon: Icons.favorite_border, text: 'Favorites'),
+              GButton(icon: Icons.explore_outlined, text: 'Explore'),
               GButton(icon: Icons.person_outline, text: 'Profile'),
             ],
           ),
