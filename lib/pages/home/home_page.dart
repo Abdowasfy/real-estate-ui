@@ -56,7 +56,9 @@ class _HomePageState extends State<HomePage> {
                     onTap: () {
                       Navigator.push(
                         context,
-                        MaterialPageRoute(builder: (context) => HomeDetails()),
+                        MaterialPageRoute(
+                          builder: (context) => HomeDetails(property: property),
+                        ),
                       );
                     },
                     child: PropertyCard(
